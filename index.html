@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="احجز تذاكر حفلات صيف العلمين الجديدة — عمرو دياب، شيرين، تامر حسني، ويجز وأكثر. مراحل VIP وStandard، وروابط خرائط جوجل مباشرة.">
+  <title>حفلة | حفلات العلمين الجديدة 2026</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%230f1430'/><text x='50' y='68' font-size='56' text-anchor='middle'>🎫</text></svg>">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div class="announce-bar">
+    <div class="container announce-inner">
+      <span data-i18n="announce">🎉 موسم يلا ساحل انطلق — كل الحفلات في العلمين الجديدة بأسعار رسمية</span>
+      <a href="#concerts" data-i18n="announceCta">اعرض الجدول ←</a>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand">
+        <span class="brand-logo">🎫</span>
+        <span class="brand-name" data-i18n="brandName">حفلة</span>
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#concerts" data-i18n="navConcerts">الحفلات</a>
+        <a href="#venues" data-i18n="navVenues">الأماكن</a>
+        <a href="#how" data-i18n="navHow">ازاي تشتري</a>
+        <a href="#faq" data-i18n="navFaq">أسئلة شائعة</a>
+      </nav>
+      <div class="header-actions">
+        <button id="langToggle" class="btn btn-ghost btn-sm" title="Switch language">EN</button>
+        <button id="bookingsBtn" class="btn btn-ghost btn-sm" data-i18n="myBookings">حجوزاتي</button>
+        <button id="cartButton" class="btn btn-primary btn-sm cart-btn" aria-label="Cart">
+          <span data-i18n="cartLabel">السلة</span> 🛒 <span id="cartCount" class="cart-count">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="hero-eyebrow" data-i18n="heroEyebrow">مهرجان يلا ساحل · العلمين الجديدة</span>
+          <h1><span data-i18n="heroT1">الحفلات الكبيرة بتتبقى</span><br><span class="grad" data-i18n="heroT2">في العلمين الجديدة</span></h1>
+          <p data-i18n="heroSub">عمرو دياب، شيرين، تامر حسني، ويجز، كايروكي… على مسرح U Arena وأهم أماكن الساحل. اختار مرحلتك (VIP أو Standard) واحجز في دقيقة.</p>
+          <div class="hero-actions">
+            <a href="#concerts" class="btn btn-primary btn-lg" data-i18n="heroCta">احجز تذكرتك الآن</a>
+            <a href="#venues" class="btn btn-ghost btn-lg" data-i18n="heroHow">الأماكن والخرائط</a>
+          </div>
+          <ul class="hero-stats">
+            <li><strong>23</strong> <span data-i18n="statConcerts">حفلة قادمة</span></li>
+            <li><strong>+20</strong> <span data-i18n="statArtists">نجم وفرقة</span></li>
+            <li><strong>4</strong> <span data-i18n="statVenues">أماكن بالخرائط</span></li>
+          </ul>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="stage">
+            <div class="stage-lights">
+              <span></span><span></span><span></span><span></span><span></span>
+            </div>
+            <div class="stage-floor"></div>
+            <div class="stage-ticket t1"><span>🎫</span><b>U Arena</b></div>
+            <div class="stage-ticket t2"><span>✨</span><b>VIP Stage</b></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Search & Filters -->
+    <section class="container search-section" aria-label="Search and filters">
+      <div class="search-bar">
+        <span class="search-icon" aria-hidden="true">🔍</span>
+        <input type="search" id="searchInput" data-i18n-ph="searchPh" placeholder="دور على فنان أو مكان…" aria-label="Search artist or venue">
+      </div>
+      <div class="filters">
+        <div class="filter-group">
+          <label for="genreFilter" data-i18n="filterGenre">النوع:</label>
+          <select id="genreFilter">
+            <option value="all" data-i18n="all">الكل</option>
+            <option value="pop">Pop</option>
+            <option value="shaabi">Shaabi</option>
+            <option value="mahraganat">Mahraganat</option>
+            <option value="rock">Rock</option>
+            <option value="tarab">Tarab</option>
+          </select>
+        </div>
+        <div class="filter-group">
+          <label for="areaFilter" data-i18n="filterArea">المنطقة:</label>
+          <select id="areaFilter">
+            <option value="all" data-i18n="all">الكل</option>
+            <option value="alamein">New Alamein City</option>
+            <option value="marina">Marina / Porto Golf</option>
+            <option value="dbay">D-BAY</option>
+          </select>
+        </div>
+        <div class="filter-group">
+          <label for="sortFilter" data-i18n="filterSort">الترتيب:</label>
+          <select id="sortFilter">
+            <option value="date" data-i18n="sortDate">الأقرب تاريخياً</option>
+            <option value="priceAsc" data-i18n="sortPriceAsc">السعر: من الأقل</option>
+            <option value="priceDesc" data-i18n="sortPriceDesc">السعر: من الأعلى</option>
+          </select>
+        </div>
+        <button id="clearFilters" class="btn btn-ghost btn-sm" data-i18n="clearFilters">مسح الفلاتر ✕</button>
+      </div>
+      <p id="resultCount" class="result-count" aria-live="polite"></p>
+    </section>
+
+    <!-- Concerts grid -->
+    <section id="concerts" class="container concerts-section">
+      <h2 class="section-title" data-i18n="concertsTitle">جدول الحفلات القادمة</h2>
+      <div id="concertsGrid" class="concerts-grid"></div>
+      <p id="noResults" class="no-results hidden" data-i18n="noResults">مفيش حفلات مطابقة. جرّب تعدل الفلاتر 😊</p>
+    </section>
+
+    <!-- Venues with maps -->
+    <section id="venues" class="container venues-section">
+      <h2 class="section-title" data-i18n="venuesTitle">أماكن الحفلات وخرائط جوجل</h2>
+      <p class="section-sub" data-i18n="venuesSub">كل مكان له لينك خريطة مباشر عشان توصل بسهولة.</p>
+      <div id="venuesGrid" class="venues-grid"></div>
+    </section>
+
+    <!-- How it works -->
+    <section id="how" class="how-section">
+      <div class="container">
+        <h2 class="section-title" data-i18n="howTitle">إزاي تشتري تذكرتك؟</h2>
+        <div class="steps">
+          <div class="step">
+            <span class="step-num">1</span>
+            <h3 data-i18n="step1T">اختار الحفلة والمرحلة</h3>
+            <p data-i18n="step1S">اختار نجمك، حدد مرحلتك: VIP أو Gold أو Standard.</p>
+          </div>
+          <div class="step">
+            <span class="step-num">2</span>
+            <h3 data-i18n="step2T">حدد عدد التذاكر</h3>
+            <p data-i18n="step2S">زود أو قلل عدد التذاكر حسب ما يناسبك.</p>
+          </div>
+          <div class="step">
+            <span class="step-num">3</span>
+            <h3 data-i18n="step3T">اكتب بياناتك</h3>
+            <p data-i18n="step3S">الاسم ورقم الواتساب بس، من غير تسجيل.</p>
+          </div>
+          <div class="step">
+            <span class="step-num">4</span>
+            <h3 data-i18n="step4T">استلم التذاكر</h3>
+            <p data-i18n="step4S">تذاكرك (QR كود) هتيجي على واتساب قبل الحفل.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="container faq-section">
+      <h2 class="section-title" data-i18n="faqTitle">أسئلة شائعة</h2>
+      <details class="faq-item">
+        <summary data-i18n="faq1q">إزاي أستلم التذاكر بعد ما أدفع؟</summary>
+        <p data-i18n="faq1a">بعد تأكيد الحجز هنبعتلك تذاكرك على واتساب في صورة QR كود، امسحه عند بوابة الدخول يوم الحفل في العلمين الجديدة.</p>
+      </details>
+      <details class="faq-item">
+        <summary data-i18n="faq2q">الفرق بين مرحلة VIP وStandard؟</summary>
+        <p data-i18n="faq2a">مرحلة VIP بتديك مقاعد/وقوف قدام المسرح مع دخول مميز، ومرحلة Standard بتديك مداخل رئيسية بسعر أقل. Gold مرحلة وسطى بمقاعد قريبة من المسرح.</p>
+      </details>
+      <details class="faq-item">
+        <summary data-i18n="faq3q">أوصل لأماكن الحفلات إزاي؟</summary>
+        <p data-i18n="faq3a">كل مكان في قسم «أماكن الحفلات» معاه لينك خرائط جوجل مباشر يفتحلك الطريق من مكانك.</p>
+      </details>
+      <details class="faq-item">
+        <summary data-i18n="faq4q">طرق الدفع المتاحة؟</summary>
+        <p data-i18n="faq4a">الدفع أونلاين بالبطاقات البنكية أو فودافون كاش، أو كاش عند الاستلام حسب الأماكن المتاحة.</p>
+      </details>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <p class="brand-name">🎫 <span data-i18n="brandName">حفلة</span></p>
+        <p data-i18n="footerTag">منصة حجز تذاكر حفلات العلمين الجديدة والساحل الشمالي</p>
+      </div>
+      <div class="footer-links">
+        <a href="#concerts" data-i18n="navConcerts">الحفلات</a>
+        <a href="#venues" data-i18n="navVenues">الأماكن</a>
+        <a href="#faq" data-i18n="navFaq">أسئلة شائعة</a>
+      </div>
+      <p class="footer-note" data-i18n="footerNote">© 2026 تذكرتنا — عرض تجريبي محلي، الأسعار والمواعيد تقريبية.</p>
+    </div>
+  </footer>
+
+  <!-- Cart drawer -->
+  <div id="cartOverlay" class="overlay hidden" role="presentation"></div>
+  <aside id="cartDrawer" class="cart-drawer" aria-label="Cart">
+    <div class="cart-header">
+      <h2 data-i18n="cartTitle">عربة التذاكر 🛒</h2>
+      <button id="closeCart" class="btn btn-ghost btn-sm" data-i18n="close">إغلاق ✕</button>
+    </div>
+    <div id="cartItems" class="cart-items"></div>
+    <div class="cart-footer">
+      <div class="cart-total">
+        <span data-i18n="total">الإجمالي</span>
+        <strong id="cartTotal">0</strong>
+      </div>
+      <button id="checkoutBtn" class="btn btn-primary btn-lg full" data-i18n="checkout">متابعة الحجز ←</button>
+    </div>
+  </aside>
+
+  <!-- Payment page -->
+  <div id="paymentPage" class="pay-page hidden" role="dialog" aria-modal="true">
+    <button id="payBack" class="btn btn-ghost btn-sm pay-back" data-i18n="payBack">← رجوع للعربة</button>
+
+    <!-- Step 1: details + payment -->
+    <div class="pay-body" id="payFormStep">
+      <div class="pay-grid">
+        <div class="pay-main">
+          <h2 class="pay-title" data-i18n="payTitle">إتمام الدفع</h2>
+
+          <div class="pay-summary" id="paySummary"></div>
+
+          <form id="payForm" novalidate>
+            <div class="pay-fields">
+              <label>
+                <span data-i18n="name">الاسم بالكامل</span>
+                <input type="text" id="payName" required autocomplete="name" placeholder="مثال: محمد أحمد">
+              </label>
+              <label>
+                <span data-i18n="phone">رقم الموبايل (واتساب)</span>
+                <input type="tel" id="payPhone" required autocomplete="tel" inputmode="tel" placeholder="01xxxxxxxxx">
+              </label>
+              <label>
+                <span data-i18n="email">البريد الإلكتروني</span>
+                <input type="email" id="payEmail" autocomplete="email" inputmode="email" placeholder="example@email.com">
+              </label>
+            </div>
+
+            <p class="pay-label" data-i18n="payment">طريقة الدفع</p>
+            <div class="pay-methods">
+              <button type="button" class="pay-method active" data-method="card"><span class="pm-ic">💳</span><span data-i18n="payCard">بطاقة بنكية</span></button>
+              <button type="button" class="pay-method" data-method="vodafone"><span class="pm-ic">📱</span><span data-i18n="payVodafone">فودافون كاش</span></button>
+              <button type="button" class="pay-method" data-method="cash"><span class="pm-ic">💵</span><span data-i18n="payCash">كاش عند الاستلام</span></button>
+            </div>
+
+            <div class="pay-method-form" id="payCardFields">
+              <label><span data-i18n="payCardNum">رقم البطاقة</span><input id="payCardNum" inputmode="numeric" autocomplete="cc-number" maxlength="19" placeholder="1234 5678 9012 3456"></label>
+              <div class="pay-row">
+                <label><span data-i18n="payExpiry">تاريخ الانتهاء</span><input id="payExpiry" inputmode="numeric" autocomplete="cc-exp" maxlength="5" placeholder="MM/YY"></label>
+                <label><span data-i18n="payCvv">CVV</span><input id="payCvv" inputmode="numeric" autocomplete="cc-csc" maxlength="4" type="password" placeholder="123"></label>
+              </div>
+              <label><span data-i18n="payCardHolder">اسم حامل البطاقة</span><input id="payCardHolder" autocomplete="cc-name" placeholder="MOHAMED AHMED"></label>
+            </div>
+
+            <div class="pay-method-form hidden" id="payVodaFields">
+              <label><span data-i18n="payVodaNum">رقم محفظة فودافون كاش</span><input id="payVodaNum" inputmode="tel" placeholder="01xxxxxxxxx"></label>
+            </div>
+
+            <div class="pay-method-form hidden" id="payCashFields">
+              <p class="pay-cash-note" data-i18n="payCashNote">هتدفع كاش عند استلام التذاكر يوم الحفل 💵</p>
+            </div>
+
+            <p id="payError" class="form-error hidden" role="alert"></p>
+            <button type="submit" class="btn btn-primary btn-lg full" id="payBtn" data-i18n="payNow">ادفع الآن ✓</button>
+            <p class="pay-secure" data-i18n="paySecure">🔒 دفع آمن ومشفر · عملية تجريبية</p>
+          </form>
+        </div>
+        <aside class="pay-side">
+          <h3 data-i18n="orderSummary">ملخص الطلب</h3>
+          <div id="paySideItems"></div>
+          <div class="pay-side-total">
+            <span data-i18n="total">الإجمالي</span>
+            <strong id="paySideTotal"></strong>
+          </div>
+        </aside>
+      </div>
+    </div>
+
+    <!-- Step 2: processing -->
+    <div class="pay-body pay-centered hidden" id="payProcessingStep">
+      <div class="pay-spinner-wrap"><span class="pay-spinner"></span></div>
+      <h2 data-i18n="payProcessing">جاري معالجة الدفع…</h2>
+      <p class="pay-proc-note" data-i18n="payProcNote">من فضلك لا تغلق الصفحة</p>
+    </div>
+
+    <!-- Step 3: success -->
+    <div class="pay-body pay-centered hidden" id="paySuccessStep">
+      <div class="pay-success-icon">✅</div>
+      <h2 data-i18n="paySuccessTitle">تم الدفع بنجاح!</h2>
+      <p class="pay-success-msg" data-i18n="paySuccessMsg">تذكرتك جاهزة أدناه — تقدر تبعت الكود على واتساب أو الإيميل من تحت.</p>
+      <div id="payTicket" class="pay-ticket"></div>
+      <div class="pay-share-row">
+        <button id="shareDownload" class="btn btn-ghost" type="button">⬇️ <span data-i18n="downloadQr">تحميل QR</span></button>
+      </div>
+      <button id="payDone" class="btn btn-primary btn-lg full" data-i18n="done">تمام</button>
+    </div>
+  </div>
+
+  <!-- Bookings modal -->
+  <div id="bookingsModal" class="modal-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="bookingsTitle">
+    <div class="modal">
+      <button id="closeBookings" class="btn btn-ghost btn-sm modal-close" data-i18n="close">إغلاق ✕</button>
+      <h2 id="bookingsTitle" data-i18n="bookingsTitle">حجوزاتك</h2>
+      <p class="section-sub saved-note" data-i18n="savedNote">الحجوزات بتتحفظ في قاعدة بيانات المتصفح (IndexedDB).</p>
+      <div id="bookingsList" class="bookings-list"></div>
+      <button id="clearBookings" class="btn btn-ghost btn-sm full" data-i18n="clearBookings">مسح كل الحجوزات</button>
+    </div>
+  </div>
+
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+  <script src="database.js"></script>
+  <script src="qr.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
